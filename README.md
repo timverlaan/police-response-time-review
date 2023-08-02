@@ -34,6 +34,3 @@ For in-depth insight into our methods and data, explore our registration: [https
 - Journal: Crime Science
 - DOI: [DOI if available]
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
