@@ -21,6 +21,18 @@ Within this repository, we provide an interactive Sankey diagram that visually r
 
 Access the interactive Sankey diagram: [Sankey Diagram](https://timverlaan.github.io/prt/sankey_prt.html).
 
+### Directed Acyclic Graph (DAG)
+
+We also present a Directed Acyclic Graph (DAG) that illustrates the causal relationships among predictor variables and their impact on police response time. This graphical representation provides a comprehensive view of the underlying factors.
+
+[View DAG](DAG2.png)
+
+### Flow Chart
+
+For a more process-oriented understanding, we've created a flow chart that outlines the key steps and interactions contributing to police response time prediction.
+
+[View Flow Chart](flow_chart3.png)
+
 ## Further Exploration
 
 For in-depth insight into our methods and data, explore our registration: [https://osf.io/hu2e9](https://osf.io/hu2e9).
