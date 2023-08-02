@@ -25,11 +25,15 @@ Access the interactive Sankey diagram: [Sankey Diagram](https://timverlaan.githu
 
 We also present a Directed Acyclic Graph (DAG) that illustrates the causal relationships among predictor variables and their impact on police response time. This graphical representation provides a comprehensive view of the underlying factors.
 
+![DAG Preview](DAG2.png)
+
 [View DAG](DAG2.png)
 
 ### Flow Chart
 
 The below flow chart visualizes the entire data collection process.
+
+![Flow Chart Preview](flow_chart3.png)
 
 [View Flow Chart](flow_chart3.png)
 
