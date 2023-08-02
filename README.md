@@ -28,7 +28,7 @@ For in-depth insight into our methods and data, explore our registration: [https
 
 ## Paper Reference
 
-- Title: Predictors of Police Response Time: a scoping review
+- Title: Predictors of olice response time: a scoping review
 - Authors: Tim Verlaan, Stijn Ruiter
 - Published: [Publication Date]
 - Journal: Crime Science
