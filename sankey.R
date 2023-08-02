@@ -6,7 +6,8 @@ library(ggplot2)
 library(tidyr)
 library(readxl)
 
-PRT_sankey <- read_excel("O:/OZG5/PolitievoertuigenTerPlaatse/Documents/scoping review/data/PRT_coding_v9_10_10_2022_CAPS.xlsx", sheet = 'extractions')
+url <- "https://github.com/timverlaan/prt/blob/main/PRT_coding_v9_10_10_2022.xlsx"
+PRT_sankey <- read_excel(url, sheet = 'extractions')
 
 d <- PRT_sankey
 setDT(d)
