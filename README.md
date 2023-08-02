@@ -10,8 +10,7 @@
 
 **Conclusions**: Our conclusions and discussions focus on insights and recommendations for future research, acknowledging the challenge of definitively determining causal factors for police response time. We advocate mechanistic descriptions, emphasizing response time components, standardizing predictors and outcomes, and further exploring reporting time. We also present an initial causal model derived from observed predictor subcategories.
 
-## Keywords
-
+**Keywords**
 police response time; scoping review; predictors; causal model
 
 ## The Sankey Diagram
