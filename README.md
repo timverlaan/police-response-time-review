@@ -8,7 +8,7 @@ The Sankey diagram illustrates the relationships between various factors that in
 
 ## Preview
 
-![Sankey Diagram Preview](sankey_preview.png)
+![Sankey Diagram Preview](sankey_prt.png)
 
 ## Access the Sankey Diagram
 
