@@ -27,15 +27,13 @@ We also present a Directed Acyclic Graph (DAG) that illustrates the causal relat
 
 ![DAG Preview](DAG2.png)
 
-[View DAG](DAG2.png)
+[View DAG in more detail](DAG2.png)
 
 ### Flow Chart
 
 The below flow chart visualizes the entire data collection process.
 
 ![Flow Chart Preview](flow_chart3.png)
-
-[View Flow Chart](flow_chart3.png)
 
 ## Further Exploration
 
