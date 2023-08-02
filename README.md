@@ -15,7 +15,7 @@ police response time; scoping review; predictors; causal model
 
 ## The Sankey Diagram
 
-Within this repository, we provide an interactive Sankey diagram that visually represents the intricate relationships between predictor variables and police response time. This diagram complements the review by offering an intuitive visualization of the complex interplay among various factors.
+Within this repository, we provide an interactive Sankey diagram that presents the categories of predictors found in each study and against which component(s) of police response time the predictors variables within these categories were tested.
 
 ![Sankey Diagram Preview](sankey_prt.png)
 
@@ -29,7 +29,7 @@ We also present a Directed Acyclic Graph (DAG) that illustrates the causal relat
 
 ### Flow Chart
 
-For a more process-oriented understanding, we've created a flow chart that outlines the key steps and interactions contributing to police response time prediction.
+The below flow chart visualizes the entire data collection process.
 
 [View Flow Chart](flow_chart3.png)
 
