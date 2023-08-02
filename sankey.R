@@ -6,8 +6,18 @@ library(ggplot2)
 library(tidyr)
 library(readxl)
 
-url <- "https://github.com/timverlaan/prt/blob/main/PRT_coding_v9_10_10_2022.xlsx"
-PRT_sankey <- read_excel(url, sheet = 'extractions')
+# URL of the Excel file
+url <- "https://github.com/timverlaan/prt/raw/main/PRT_coding_v9_10_10_2022.xlsx"
+
+# Download the Excel file
+temp_file <- tempfile(fileext = ".xlsx")
+download.file(url, temp_file, mode = "wb")
+
+# Read the downloaded Excel file
+data <- read_excel(temp_file, sheet = "extractions")  # Replace "SheetName" with the actual sheet name
+
+# Remove the temporary file
+unlink(temp_file))
 
 d <- PRT_sankey
 setDT(d)
