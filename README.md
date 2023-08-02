@@ -6,7 +6,7 @@
 
 **Methods**: Our review includes English-language empirical studies with quantitative data linking the outcome variable, police response time, with predictors. We present both narrative and hybrid syntheses, a novel method for intricate quantitative datasets, bridging narrative and meta-analysis.
 
-**Results**: After a meticulous search, screening, and selection process, 39 studies unveiled 630 associations between 122 predictor variables and police response time. We categorize these associations for clarity. Methodological steps and findings are available on this GitHub Page
+**Results**: After a meticulous search, screening, and selection process, 39 studies unveiled 630 associations between 122 predictor variables and police response time. We categorize these associations for clarity. Methodological steps and findings are available on this GitHub page.
 
 **Conclusions**: Our conclusions and discussions focus on insights and recommendations for future research, acknowledging the challenge of definitively determining causal factors for police response time. We advocate mechanistic descriptions, emphasizing response time components, standardizing predictors and outcomes, and further exploring reporting time. We also present an initial causal model derived from observed predictor subcategories.
 
