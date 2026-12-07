@@ -8,8 +8,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-3048-5817"
   - family-names: Ruiter
     given-names: Stijn
-repository-code: "https://github.com/timverlaan/prt"
-url: "https://timverlaan.github.io/prt/sankey_prt.html"
+repository-code: "https://github.com/timverlaan/police-response-time-review"
+url: "https://timverlaan.github.io/police-response-time-review/sankey_prt.html"
 license: CC-BY-4.0
 keywords:
   - police response time

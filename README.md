@@ -8,7 +8,7 @@ Data, code and figures for the open-access article:
 
 > Verlaan, T., & Ruiter, S. (2023). Predictors of police response time: a scoping review. *Crime Science*, 12, 19. https://doi.org/10.1186/s40163-023-00194-3
 
-**[Open the interactive Sankey diagram →](https://timverlaan.github.io/prt/sankey_prt.html)**
+**[Open the interactive Sankey diagram →](https://timverlaan.github.io/police-response-time-review/sankey_prt.html)**
 
 ## Contents
 
@@ -81,3 +81,5 @@ Data, code and figures are licensed under [CC BY 4.0](LICENSE), the same license
 ## Contact
 
 Tim Verlaan · [timverlaan.github.io](https://timverlaan.github.io)
+
+<sub>This repository was previously named `prt`; the article links to `github.com/timverlaan/prt` and `timverlaan.github.io/prt/sankey_prt.html`, which both redirect here.</sub>
