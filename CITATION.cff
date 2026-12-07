@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the article below."
+title: "Predictors of police response time: a scoping review (data, code and figures)"
+type: dataset
+authors:
+  - family-names: Verlaan
+    given-names: Tim
+    orcid: "https://orcid.org/0000-0002-3048-5817"
+  - family-names: Ruiter
+    given-names: Stijn
+repository-code: "https://github.com/timverlaan/prt"
+url: "https://timverlaan.github.io/prt/sankey_prt.html"
+license: CC-BY-4.0
+keywords:
+  - police response time
+  - scoping review
+  - policing
+  - criminology
+preferred-citation:
+  type: article
+  title: "Predictors of police response time: a scoping review"
+  authors:
+    - family-names: Verlaan
+      given-names: Tim
+      orcid: "https://orcid.org/0000-0002-3048-5817"
+    - family-names: Ruiter
+      given-names: Stijn
+  journal: "Crime Science"
+  volume: 12
+  issue: 1
+  year: 2023
+  doi: "10.1186/s40163-023-00194-3"
